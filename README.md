@@ -1,6 +1,6 @@
 # Hosting images
 
-Just use the following syntax: https://<username>.github.io/<reponame>/<path and image name>
+Just use the following syntax: `https://<username>.github.io/<reponame>/<path and image name>`
 
 ```
 https://stevedevel.github.io/tmp/
